@@ -1,15 +1,15 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<rss version="2.0"><channel><title>Dagster Changelog</title><link>https://ethomasii.github.io/dagster-changelog/</link><description>Every dagster-io/dagster release, in plain English</description><item><title>1.13.33 - 1.13.33 (core) / 0.29.33 (libraries)</title><link>https://ethomasii.github.io/dagster-changelog/index.html#1-13-33</link><guid>https://ethomasii.github.io/dagster-changelog/index.html#1-13-33</guid><pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate><description>other: **What&#x27;s new:** Performance improvements have been made for asset backfill ticks and run submissions, reducing database queries. Dagster no longer reloads runs from the database after most status changes. The asset catalog refreshes asset records less frequently, and deployments in the Helm chart can now specify a `priorityClassName`.
+<rss version="2.0"><channel><title>Dagster Changelog</title><link>https://ethomasii.github.io/dagster-changelog/</link><description>Every dagster-io/dagster release, in plain English</description><item><title>1.13.33 - 1.13.33 (core) / 0.29.33 (libraries)</title><link>https://ethomasii.github.io/dagster-changelog/index.html#1-13-33</link><guid>https://ethomasii.github.io/dagster-changelog/index.html#1-13-33</guid><pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate><description>other: **What&#x27;s new:** Performance improvements have been made for asset backfill ticks and run submissions, reducing database queries. Dagster no longer reloads runs from the database after most status changes. The asset catalog refreshes asset records based on page reloads or every 10 minutes. Deployments in the Dagster Helm chart can now accept a `priorityClassName`.
 
 **Breaking changes:** None noted.
 
-**Who should upgrade:** All users are encouraged to upgrade to benefit from the performance enhancements and bug fixes.
+**Who should upgrade:** All users are encouraged to upgrade to benefit from performance enhancements and bug fixes.
 
-[Full release notes](https://github.com/dagster-io/dagster/releases/tag/1.13.33)</description></item><item><title>1.13.32 - 1.13.32 (core) / 0.29.32 (libraries)</title><link>https://ethomasii.github.io/dagster-changelog/index.html#1-13-32</link><guid>https://ethomasii.github.io/dagster-changelog/index.html#1-13-32</guid><pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate><description>other: **What&#x27;s new:** The DuckDB, Snowflake, and BigQuery I/O managers now validate SQL identifiers before execution. The dbt Fusion engine support has moved to beta, and several improvements have been made to the `dagster-dbt` library, including faster column lineage computation and better error handling for asset definitions. UI enhancements include reduced background re-rendering and improved navigation.
+[Full release notes](https://github.com/dagster-io/dagster/releases/tag/1.13.33)</description></item><item><title>1.13.32 - 1.13.32 (core) / 0.29.32 (libraries)</title><link>https://ethomasii.github.io/dagster-changelog/index.html#1-13-32</link><guid>https://ethomasii.github.io/dagster-changelog/index.html#1-13-32</guid><pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate><description>other: **What&#x27;s new:** The DuckDB, Snowflake, and BigQuery I/O managers now validate SQL identifiers before execution. The dbt Fusion engine support has moved to beta, and several improvements have been made to the `dagster-dbt` library, including faster column lineage computation and better error handling for asset definitions. UI enhancements include reduced background re-rendering and improved navigation for jobs.
 
-**Breaking changes:** `SSHResource` now verifies host keys by default, requiring hosts to be listed in known_hosts files. The `dagster-dbt` library has updated its dependencies and behavior regarding dbt assets and tests.
+**Breaking changes:** `SSHResource` now verifies host keys by default, requiring hosts to be listed in known_hosts files. The `dagster-dbt` library has updated its dependencies and behavior regarding dbt assets and translations.
 
-**Who should upgrade:** All users are encouraged to upgrade to benefit from the latest features and bug fixes.
+**Who should upgrade:** Users leveraging dbt and I/O managers should consider upgrading to take advantage of the new validation and performance improvements.
 
 [Full release notes](https://github.com/dagster-io/dagster/releases/tag/1.13.32)</description></item><item><title>1.13.31 - 1.13.31 (core) / 0.29.31 (libraries)</title><link>https://ethomasii.github.io/dagster-changelog/index.html#1-13-31</link><guid>https://ethomasii.github.io/dagster-changelog/index.html#1-13-31</guid><pubDate>Thu, 19 Nov 2026 00:00:00 +0000</pubDate><description>other: **What&#x27;s new:** The GitHub Actions workflows now run on `ubuntu-24.04`. Asset and op graphs have improved layout speed and reduced blank space, enhancing performance for large graphs. The asset catalog and run Gantt chart also see performance improvements.
 
@@ -35,35 +35,35 @@
 
 **Who should upgrade:** Users of Dagster, especially those utilizing the updated libraries and UI features, should consider upgrading.
 
-[Full release notes](https://github.com/dagster-io/dagster/releases/tag/1.13.28)</description></item><item><title>1.13.27 - 1.13.27 (core) / 0.29.27 (libraries)</title><link>https://ethomasii.github.io/dagster-changelog/index.html#1-13-27</link><guid>https://ethomasii.github.io/dagster-changelog/index.html#1-13-27</guid><pubDate>Mon, 26 Oct 2026 00:00:00 +0000</pubDate><description>other: **What&#x27;s new:** New Dagster+ organizations will only have the `[Dagster Plus] Run Exceeds 24 Hours` alert policy by default. A mobile layout for the run details page has been added, and BigQuery Insights cost queries now limit job history scans to the dbt invocation&#x27;s time window. Snowflake connections with `connection_string` will now identify Dagster as the partner application.
+[Full release notes](https://github.com/dagster-io/dagster/releases/tag/1.13.28)</description></item><item><title>1.13.27 - 1.13.27 (core) / 0.29.27 (libraries)</title><link>https://ethomasii.github.io/dagster-changelog/index.html#1-13-27</link><guid>https://ethomasii.github.io/dagster-changelog/index.html#1-13-27</guid><pubDate>Mon, 26 Oct 2026 00:00:00 +0000</pubDate><description>other: **What&#x27;s new:** New Dagster+ organizations will only have the `[Dagster Plus] Run Exceeds 24 Hours` alert policy by default. A mobile layout for the run details page has been added, and BigQuery Insights cost queries now limit scans to the dbt invocation&#x27;s time window. Snowflake connections with `connection_string` will now identify Dagster as the partner application.
 
 **Breaking changes:** None noted.
 
 **Who should upgrade:** Users looking to benefit from the latest features and bug fixes should upgrade.
 
-[Full release notes](https://github.com/dagster-io/dagster/releases/tag/1.13.27)</description></item><item><title>1.13.26 - 1.13.26 (core) / 0.29.26 (libraries)</title><link>https://ethomasii.github.io/dagster-changelog/index.html#1-13-26</link><guid>https://ethomasii.github.io/dagster-changelog/index.html#1-13-26</guid><pubDate>Fri, 09 Oct 2026 00:00:00 +0000</pubDate><description>other: **What&#x27;s new:** Sensor ticks now fail with explicit errors for run requests exceeding the instance&#x27;s limit. The `SF_PARTNER_ID` environment variable is set by default for Snowflake connections. Run monitoring includes debug info from the run worker when failures occur. The `dagster-dbt` library has improved handling of metadata and asset materializations.
+[Full release notes](https://github.com/dagster-io/dagster/releases/tag/1.13.27)</description></item><item><title>1.13.26 - 1.13.26 (core) / 0.29.26 (libraries)</title><link>https://ethomasii.github.io/dagster-changelog/index.html#1-13-26</link><guid>https://ethomasii.github.io/dagster-changelog/index.html#1-13-26</guid><pubDate>Fri, 09 Oct 2026 00:00:00 +0000</pubDate><description>other: **What&#x27;s new:** Sensor ticks that exceed the instance&#x27;s run size limit now fail with an explicit error. The `SF_PARTNER_ID` environment variable is set by default for Snowflake connections. Run monitoring includes debug info from the run worker when a run fails. The `dagster-dbt` library has several updates, including improved handling of dbt Fusion models and metadata.
 
 **Breaking changes:** `dagster-dbt` no longer installs `dbt-core`; it must be installed separately using the `dagster-dbt[dbt-core]` extra.
 
-**Who should upgrade:** Users of `dagster-dbt` and those needing improved run monitoring and error handling should consider upgrading.
+**Who should upgrade:** Users of `dagster-dbt` and those needing improved error handling and monitoring should consider upgrading.
 
-[Full release notes](https://github.com/dagster-io/dagster/releases/tag/1.13.26)</description></item><item><title>1.13.25 - 1.13.25 (core) / 0.29.25 (libraries)</title><link>https://ethomasii.github.io/dagster-changelog/index.html#1-13-25</link><guid>https://ethomasii.github.io/dagster-changelog/index.html#1-13-25</guid><pubDate>Thu, 01 Oct 2026 00:00:00 +0000</pubDate><description>other: **What&#x27;s new:** Performance improvements for declarative automation of partitioned assets with long materialization histories have been made. The UI now features a mobile layout and enhanced navigation, and the ECS run launcher supports resuming run workers. Prefect Pipes clients now utilize Prefect&#x27;s logs API by default, eliminating the need for a shared filesystem or bucket.
+[Full release notes](https://github.com/dagster-io/dagster/releases/tag/1.13.26)</description></item><item><title>1.13.25 - 1.13.25 (core) / 0.29.25 (libraries)</title><link>https://ethomasii.github.io/dagster-changelog/index.html#1-13-25</link><guid>https://ethomasii.github.io/dagster-changelog/index.html#1-13-25</guid><pubDate>Thu, 01 Oct 2026 00:00:00 +0000</pubDate><description>other: **What&#x27;s new:** Performance improvements for declarative automation of partitioned assets with long materialization histories have been made. The UI now features a mobile layout and enhanced navigation. The ECS run launcher supports resuming run workers, and Prefect Pipes clients now utilize Prefect&#x27;s logs API by default.
 
 **Breaking changes:** None noted.
 
-**Who should upgrade:** All users are encouraged to upgrade to benefit from the latest enhancements and bug fixes.
+**Who should upgrade:** Users looking for improved performance and mobile UI enhancements should consider upgrading.
 
 [Full release notes](https://github.com/dagster-io/dagster/releases/tag/1.13.25)</description></item><item><title>1.13.24 - 1.13.24 (core) / 0.29.24 (libraries)</title><link>https://ethomasii.github.io/dagster-changelog/index.html#1-13-24</link><guid>https://ethomasii.github.io/dagster-changelog/index.html#1-13-24</guid><pubDate>Mon, 21 Sep 2026 00:00:00 +0000</pubDate><description>other: **What&#x27;s new:** Projects with non-importable root modules now raise a clear error instead of a `ModuleNotFoundError`. The ECS agent in Dagster Cloud supports cross-account service discovery, and `fetch_column_metadata()` in Dagster DBT now emits column lineage for dbt snapshots on version 1.12 and later.
 
 **Breaking changes:** None noted.
 
-**Who should upgrade:** All users are encouraged to upgrade for improved error handling and new features.
+**Who should upgrade:** Users leveraging Dagster Cloud, DBT, or those encountering the fixed bugs should consider upgrading.
 
 [Full release notes](https://github.com/dagster-io/dagster/releases/tag/1.13.24)</description></item><item><title>1.13.23 - 1.13.23 (core) / 0.29.23 (libraries)</title><link>https://ethomasii.github.io/dagster-changelog/index.html#1-13-23</link><guid>https://ethomasii.github.io/dagster-changelog/index.html#1-13-23</guid><pubDate>Wed, 16 Sep 2026 00:00:00 +0000</pubDate><description>other: **What&#x27;s new:** Dagster+ now allows alert policies to target deployment capacity metrics. Fast deploys in Dagster+ Serverless will build a Docker image when the environment cannot run a Python executable. Component definition files can use both `.yml` and `.yaml` extensions, with `.yaml` taking precedence. Multi-platform images for `dagster-k8s`, `dagster-celery-k8s`, and `user-code-example` are now available.
 
 **Breaking changes:** None noted.
 
-**Who should upgrade:** Users looking to leverage new alert policies and improved deployment options should upgrade.
+**Who should upgrade:** Users looking to leverage the new alert policies and deployment features should upgrade.
 
 [Full release notes](https://github.com/dagster-io/dagster/releases/tag/1.13.23)</description></item><item><title>1.13.22 - 1.13.22 (core) / 0.29.22 (libraries)</title><link>https://ethomasii.github.io/dagster-changelog/index.html#1-13-22</link><guid>https://ethomasii.github.io/dagster-changelog/index.html#1-13-22</guid><pubDate>Fri, 11 Sep 2026 00:00:00 +0000</pubDate><description>other: **What&#x27;s new:** Run dequeuing is now faster with concurrency pools, as pool state is read once per dequeue pass. In Dagster+, the MCP server&#x27;s job and asset run tools no longer require a code location and repository name. The tick timeline now supports time window filtering, paging, and live updates. A new Prefect integration is available in preview for launching deployments and tasks from Dagster assets.
 
@@ -75,9 +75,9 @@
 
 **Breaking changes:** None noted.
 
-**Who should upgrade:** Users of Dagster+ and those managing alert policies should consider upgrading.
+**Who should upgrade:** Users of Dagster+ and those managing asset backfills should consider upgrading for improved functionality and bug fixes.
 
-[Full release notes](https://github.com/dagster-io/dagster/releases/tag/1.13.21)</description></item><item><title>1.13.20 - 1.13.20 (core) / 0.29.20 (libraries)</title><link>https://ethomasii.github.io/dagster-changelog/index.html#1-13-20</link><guid>https://ethomasii.github.io/dagster-changelog/index.html#1-13-20</guid><pubDate>Thu, 27 Aug 2026 00:00:00 +0000</pubDate><description>other: **What&#x27;s new:** Dynamic partitions in Dagster+ can now be wiped and deleted in one action, improving asset health management. Alert policies have been enhanced to notify users on successful code location deployments. The UI has been updated with recent search filters in the autocomplete dropdown and refreshed branding elements.
+[Full release notes](https://github.com/dagster-io/dagster/releases/tag/1.13.21)</description></item><item><title>1.13.20 - 1.13.20 (core) / 0.29.20 (libraries)</title><link>https://ethomasii.github.io/dagster-changelog/index.html#1-13-20</link><guid>https://ethomasii.github.io/dagster-changelog/index.html#1-13-20</guid><pubDate>Thu, 27 Aug 2026 00:00:00 +0000</pubDate><description>other: **What&#x27;s new:** In Dagster+, users can now wipe and delete dynamic partitions in one action, improving asset management. Alert policies have been enhanced to notify on successful code location deployments. The UI has been updated with recent search filters in the autocomplete dropdown and refreshed branding elements.
 
 **Breaking changes:** None noted.
 
@@ -89,17 +89,17 @@
 
 **Who should upgrade:** Users looking to improve their experience with the automation condition evaluation table should consider upgrading.
 
-[Full release notes](https://github.com/dagster-io/dagster/releases/tag/1.13.19)</description></item><item><title>1.13.18 - 1.13.18 (core) / 0.29.18 (libraries)</title><link>https://ethomasii.github.io/dagster-changelog/index.html#1-13-18</link><guid>https://ethomasii.github.io/dagster-changelog/index.html#1-13-18</guid><pubDate>Fri, 14 Aug 2026 00:00:00 +0000</pubDate><description>other: **What&#x27;s new:** Assets with all failed partitions awaiting an automatic retry now show a warning health status. The `SnowflakeDbtProjectComponent` has been updated to support configuring `defs_state` for versioned state storage in Dagster+ deployments.
+[Full release notes](https://github.com/dagster-io/dagster/releases/tag/1.13.19)</description></item><item><title>1.13.18 - 1.13.18 (core) / 0.29.18 (libraries)</title><link>https://ethomasii.github.io/dagster-changelog/index.html#1-13-18</link><guid>https://ethomasii.github.io/dagster-changelog/index.html#1-13-18</guid><pubDate>Fri, 14 Aug 2026 00:00:00 +0000</pubDate><description>other: **What&#x27;s new:** Assets with all failed partitions awaiting automatic retry now show a warning health status. The `SnowflakeDbtProjectComponent` has been updated to support configuring `defs_state` for versioned state storage in Dagster+ deployments.
 
 **Breaking changes:** None noted.
 
-**Who should upgrade:** Users of the `SnowflakeDbtProjectComponent` and those interested in improved asset health reporting should consider upgrading.
+**Who should upgrade:** Users of the affected components and those utilizing Dagster+ should consider upgrading.
 
-[Full release notes](https://github.com/dagster-io/dagster/releases/tag/1.13.18)</description></item><item><title>1.13.17 - 1.13.17 (core) / 0.29.17 (libraries)</title><link>https://ethomasii.github.io/dagster-changelog/index.html#1-13-17</link><guid>https://ethomasii.github.io/dagster-changelog/index.html#1-13-17</guid><pubDate>Fri, 07 Aug 2026 00:00:00 +0000</pubDate><description>other: **What&#x27;s new:** The asset health status now shows a `WARNING` when all materialization failures are pending retry, with alerts reflecting this change. The asset graph sidebar&#x27;s search functionality has been improved to match only displayed assets and sort results alphabetically. Additionally, a new &quot;Copy asset key&quot; option has been added to the asset node context menu.
+[Full release notes](https://github.com/dagster-io/dagster/releases/tag/1.13.18)</description></item><item><title>1.13.17 - 1.13.17 (core) / 0.29.17 (libraries)</title><link>https://ethomasii.github.io/dagster-changelog/index.html#1-13-17</link><guid>https://ethomasii.github.io/dagster-changelog/index.html#1-13-17</guid><pubDate>Fri, 07 Aug 2026 00:00:00 +0000</pubDate><description>other: **What&#x27;s new:** Assets with all materialization failures pending an automatic retry now show a `WARNING` health status. The asset graph sidebar&#x27;s search functionality has been improved to match only visible assets and sort results alphabetically. A new &quot;Copy asset key&quot; option has been added to the asset node context menu.
 
 **Breaking changes:** None noted.
 
-**Who should upgrade:** Users looking to benefit from the latest improvements and bug fixes should upgrade.
+**Who should upgrade:** Users of the affected components and features should consider upgrading for improved functionality and bug fixes.
 
 [Full release notes](https://github.com/dagster-io/dagster/releases/tag/1.13.17)</description></item><item><title>1.13.16 - 1.13.16 (core) / 0.29.16 (libraries)</title><link>https://ethomasii.github.io/dagster-changelog/index.html#1-13-16</link><guid>https://ethomasii.github.io/dagster-changelog/index.html#1-13-16</guid><pubDate>Thu, 30 Jul 2026 00:00:00 +0000</pubDate><description>other: **What&#x27;s new:** Declarative Automation can now automate jobs in preview, allowing job runs based on specified conditions. The new Automation tab on job pages provides evaluation history. Additionally, the Components tab now displays all component instances in a code location.
 
@@ -120,13 +120,13 @@ Users looking to orchestrate dbt projects on Snowflake should consider upgrading
 
 **Breaking changes:** None noted.
 
-**Who should upgrade:** All users experiencing issues with asset materialization should consider upgrading.
+**Who should upgrade:** Users experiencing the mentioned errors should upgrade to this version.
 
 [Full release notes](https://github.com/dagster-io/dagster/releases/tag/1.13.14)</description></item><item><title>1.13.13 - 1.13.13 (core) / 0.29.13 (libraries)</title><link>https://ethomasii.github.io/dagster-changelog/index.html#1-13-13</link><guid>https://ethomasii.github.io/dagster-changelog/index.html#1-13-13</guid><pubDate>Thu, 09 Jul 2026 00:00:00 +0000</pubDate><description>other: **What&#x27;s new:** The asset launch dialog now automatically expands the warnings section when alerts are present. This enhancement improves user experience by making important alerts more visible.
 
 **Breaking changes:** None noted.
 
-**Who should upgrade:** Users experiencing issues with `dagster` installations or viewing tick details for declarative automation runs should upgrade.
+**Who should upgrade:** Users experiencing issues with `dagster` installations or viewing tick details for declarative automation runs should consider upgrading.
 
 [Full release notes](https://github.com/dagster-io/dagster/releases/tag/1.13.13)</description></item><item><title>1.13.12 - 1.13.12 (core) / 0.29.12 (libraries)</title><link>https://ethomasii.github.io/dagster-changelog/index.html#1-13-12</link><guid>https://ethomasii.github.io/dagster-changelog/index.html#1-13-12</guid><pubDate>Thu, 02 Jul 2026 00:00:00 +0000</pubDate><description>other: **What&#x27;s new:** The runs feed performance has been improved for large asset targets, now fetching a bounded preview and loading full lists on demand. Additionally, a new `dashboard_refresh_interval` parameter has been added to `PipesEMRServerlessClient`, with an increased default to prevent Spark UI URLs from being invalidated prematurely.
 
@@ -134,19 +134,19 @@ Users looking to orchestrate dbt projects on Snowflake should consider upgrading
 
 **Who should upgrade:** Users experiencing issues with asset checks or code location errors should consider upgrading.
 
-[Full release notes](https://github.com/dagster-io/dagster/releases/tag/1.13.12)</description></item><item><title>1.13.11 - 1.13.11 (core) / 0.29.11 (libraries)</title><link>https://ethomasii.github.io/dagster-changelog/index.html#1-13-11</link><guid>https://ethomasii.github.io/dagster-changelog/index.html#1-13-11</guid><pubDate>Thu, 25 Jun 2026 00:00:00 +0000</pubDate><description>other: **What&#x27;s new:** The asset catalog page now uses a virtualized list to improve UI performance with large asset groups. A new `&quot;insights&quot;` option has been added to `DbtProjectComponent` for tracking in YAML config. Additionally, the `Run` GraphQL type now includes a `limit` argument and new fields for asset selection counts.
+[Full release notes](https://github.com/dagster-io/dagster/releases/tag/1.13.12)</description></item><item><title>1.13.11 - 1.13.11 (core) / 0.29.11 (libraries)</title><link>https://ethomasii.github.io/dagster-changelog/index.html#1-13-11</link><guid>https://ethomasii.github.io/dagster-changelog/index.html#1-13-11</guid><pubDate>Thu, 25 Jun 2026 00:00:00 +0000</pubDate><description>other: **What&#x27;s new:** The asset catalog page now uses a virtualized list to improve UI performance with large asset groups. A new `&quot;insights&quot;` option has been added to `DbtProjectComponent` for tracking in YAML config. Additionally, the `Run` GraphQL type now includes a `limit` argument for asset/check selection previews.
 
 **Breaking changes:** None noted.
 
-**Who should upgrade:** Users looking for improved UI performance and enhanced tracking capabilities should upgrade.
+**Who should upgrade:** Users looking to enhance UI performance and utilize new tracking features should upgrade.
 
-[Full release notes](https://github.com/dagster-io/dagster/releases/tag/1.13.11)</description></item><item><title>1.13.10 - 1.13.10 (core) / 0.29.10 (libraries)</title><link>https://ethomasii.github.io/dagster-changelog/index.html#1-13-10</link><guid>https://ethomasii.github.io/dagster-changelog/index.html#1-13-10</guid><pubDate>Thu, 18 Jun 2026 00:00:00 +0000</pubDate><description>other: **What&#x27;s new:** This release includes several bug fixes, such as resolving issues with stale materialization events and stuck asset backfills. Performance improvements were made for loading backfills and rendering UI views with truncated text. Additionally, a dependency issue with `dagster_cloud.serverless` was addressed.
+[Full release notes](https://github.com/dagster-io/dagster/releases/tag/1.13.11)</description></item><item><title>1.13.10 - 1.13.10 (core) / 0.29.10 (libraries)</title><link>https://ethomasii.github.io/dagster-changelog/index.html#1-13-10</link><guid>https://ethomasii.github.io/dagster-changelog/index.html#1-13-10</guid><pubDate>Thu, 18 Jun 2026 00:00:00 +0000</pubDate><description>other: **What&#x27;s new:** This release includes several bug fixes, such as resolving issues with stale materialization events and stuck asset backfills. Performance improvements were made for loading backfills and rendering views with truncated text. Additionally, a dependency issue with `dagster_cloud.serverless` was addressed.
 
 **Breaking changes:** None noted.
 
-**Who should upgrade:** All users are encouraged to upgrade to benefit from these fixes and improvements.
+**Who should upgrade:** All users are encouraged to upgrade to benefit from these fixes and performance enhancements.
 
-[Full release notes](https://github.com/dagster-io/dagster/releases/tag/1.13.10)</description></item><item><title>1.13.9 - 1.13.9 (core) / 0.29.9 (libraries)</title><link>https://ethomasii.github.io/dagster-changelog/index.html#1-13-9</link><guid>https://ethomasii.github.io/dagster-changelog/index.html#1-13-9</guid><pubDate>Thu, 11 Jun 2026 00:00:00 +0000</pubDate><description>other: **What&#x27;s new:** Asset group names can now include `/` for hierarchical organization, and an `is:` filter has been added for asset selection by type. The lineage view now features a &quot;Save selection&quot; button, and S3 uploads will retry on transient HTTP 500 errors. User code deployments can now run multiple replicas without triggering unnecessary reloads.
+[Full release notes](https://github.com/dagster-io/dagster/releases/tag/1.13.10)</description></item><item><title>1.13.9 - 1.13.9 (core) / 0.29.9 (libraries)</title><link>https://ethomasii.github.io/dagster-changelog/index.html#1-13-9</link><guid>https://ethomasii.github.io/dagster-changelog/index.html#1-13-9</guid><pubDate>Thu, 11 Jun 2026 00:00:00 +0000</pubDate><description>other: **What&#x27;s new:** Asset group names can now include `/` for hierarchical organization, and an `is:` filter has been added for asset selection by type. The lineage view now features a &quot;Save selection&quot; button, and S3 uploads will retry on transient HTTP 500 errors. User code deployments can now run multiple replicas without triggering spurious reloads.
 
 **Breaking changes:** None noted.
 
@@ -156,33 +156,33 @@ Users looking to orchestrate dbt projects on Snowflake should consider upgrading
 
 **Breaking changes:** None noted.
 
-**Who should upgrade:** All users are encouraged to upgrade for improved functionality and security fixes.
+**Who should upgrade:** All users are encouraged to upgrade to benefit from the latest features and bug fixes.
 
-[Full release notes](https://github.com/dagster-io/dagster/releases/tag/1.13.8)</description></item><item><title>1.13.7 - 1.13.7 (core) / 0.29.7 (libraries)</title><link>https://ethomasii.github.io/dagster-changelog/index.html#1-13-7</link><guid>https://ethomasii.github.io/dagster-changelog/index.html#1-13-7</guid><pubDate>Thu, 28 May 2026 00:00:00 +0000</pubDate><description>other: **What&#x27;s new:** The release introduces an `owners` parameter for `build_schedule_from_partitioned_job`, allowing users to set owners on schedules. It also adds support for Python versions 3.12, 3.13, and 3.14 in `dagster-airlift`, and the Fivetran component now includes a `fetch_column_metadata` option for synced tables. Additionally, `dagster-k8s` run pods can inherit configuration settings from user deployments when specified in the Helm chart.
+[Full release notes](https://github.com/dagster-io/dagster/releases/tag/1.13.8)</description></item><item><title>1.13.7 - 1.13.7 (core) / 0.29.7 (libraries)</title><link>https://ethomasii.github.io/dagster-changelog/index.html#1-13-7</link><guid>https://ethomasii.github.io/dagster-changelog/index.html#1-13-7</guid><pubDate>Thu, 28 May 2026 00:00:00 +0000</pubDate><description>other: **What&#x27;s new:** The release introduces an `owners` parameter for `build_schedule_from_partitioned_job`, allowing for owner assignment on schedules. It also adds support for Python versions 3.12, 3.13, and 3.14 in `dagster-airlift`, and the Fivetran component now includes a `fetch_column_metadata` option. Additionally, `dagster-k8s` run pods can inherit configuration settings from user deployments when specified in the Helm chart.
 
 **Breaking changes:** None noted.
 
 **Who should upgrade:** Users looking to leverage the new features and improvements should upgrade.
 
-[Full release notes](https://github.com/dagster-io/dagster/releases/tag/1.13.7)</description></item><item><title>1.13.6 - 1.13.6 (core) / 0.29.6 (libraries)</title><link>https://ethomasii.github.io/dagster-changelog/index.html#1-13-6</link><guid>https://ethomasii.github.io/dagster-changelog/index.html#1-13-6</guid><pubDate>Fri, 22 May 2026 00:00:00 +0000</pubDate><description>other: **What&#x27;s new:** The release introduces round-robin dispatching for schedule, sensor, and asset daemon ticks to improve performance across code locations. A new CLI command `dg api run launch` allows launching runs against the Dagster+ API. Additionally, the asset catalog now features a toggle to hide duplicate assets and improvements have been made for assets sharing the same cron schedule.
+[Full release notes](https://github.com/dagster-io/dagster/releases/tag/1.13.7)</description></item><item><title>1.13.6 - 1.13.6 (core) / 0.29.6 (libraries)</title><link>https://ethomasii.github.io/dagster-changelog/index.html#1-13-6</link><guid>https://ethomasii.github.io/dagster-changelog/index.html#1-13-6</guid><pubDate>Fri, 22 May 2026 00:00:00 +0000</pubDate><description>other: **What&#x27;s new:** The release introduces round-robin dispatching for schedule, sensor, and asset daemon ticks to enhance performance. A new CLI command `dg api run launch` allows launching runs against the Dagster+ API. Additionally, the asset catalog now features a toggle to hide duplicate assets and improvements have been made for assets sharing the same cron schedule.
 
 **Breaking changes:** None noted.
 
-**Who should upgrade:** Users looking to enhance performance and utilize new CLI features should consider upgrading.
+**Who should upgrade:** All users are encouraged to upgrade for improved performance and bug fixes.
 
-[Full release notes](https://github.com/dagster-io/dagster/releases/tag/1.13.6)</description></item><item><title>1.13.5 - 1.13.5 (core) / 0.29.5 (libraries)</title><link>https://ethomasii.github.io/dagster-changelog/index.html#1-13-5</link><guid>https://ethomasii.github.io/dagster-changelog/index.html#1-13-5</guid><pubDate>Fri, 15 May 2026 00:00:00 +0000</pubDate><description>other: **What&#x27;s new:** This release introduces kinds tags for Alteryx, Boomi, and SAP, and increases the SQLite `busy_timeout` default to 30 seconds for better performance with slow filesystems. The `dagstermill` library now requires `papermill&gt;=2.0.0`, and a new flag for pod deletion has been added in `dagster-k8s`.
+[Full release notes](https://github.com/dagster-io/dagster/releases/tag/1.13.6)</description></item><item><title>1.13.5 - 1.13.5 (core) / 0.29.5 (libraries)</title><link>https://ethomasii.github.io/dagster-changelog/index.html#1-13-5</link><guid>https://ethomasii.github.io/dagster-changelog/index.html#1-13-5</guid><pubDate>Fri, 15 May 2026 00:00:00 +0000</pubDate><description>other: **What&#x27;s new:** This release introduces kinds tags for Alteryx, Boomi, and SAP, and increases the SQLite `busy_timeout` default from 5s to 30s for better performance with slow filesystems. The UI has seen changes, including the removal of the &quot;Scheduled&quot; tab and improvements to the sensor tick timeline. Additionally, `dagstermill` now requires `papermill&gt;=2.0.0`.
+
+**Breaking changes:** `dagstermill` has dropped support for papermill 1.x.
+
+**Who should upgrade:** Users of `dagstermill` and those needing improved SQLite performance should consider upgrading.
+
+[Full release notes](https://github.com/dagster-io/dagster/releases/tag/1.13.5)</description></item><item><title>1.13.4 - 1.13.4 (core) / 0.29.4 (libraries)</title><link>https://ethomasii.github.io/dagster-changelog/index.html#1-13-4</link><guid>https://ethomasii.github.io/dagster-changelog/index.html#1-13-4</guid><pubDate>Thu, 14 May 2026 00:00:00 +0000</pubDate><description>other: **What&#x27;s new:** This release introduces support for `typing.Mapping` and `typing.Sequence` annotations on op and asset inputs. A new `path_prefix` parameter has been added to `DagsterGraphQLClient` for webserver deployments behind a non-root path. Additionally, a `storage_kind` field has been added to `TableMetadataSet` to specify the storage system backing a table.
 
 **Breaking changes:** None noted.
 
-**Who should upgrade:** Users of `dagstermill` and those utilizing SQLite event log storage should consider upgrading.
+**Who should upgrade:** Users looking to leverage the new features and improvements should consider upgrading.
 
-[Full release notes](https://github.com/dagster-io/dagster/releases/tag/1.13.5)</description></item><item><title>1.13.4 - 1.13.4 (core) / 0.29.4 (libraries)</title><link>https://ethomasii.github.io/dagster-changelog/index.html#1-13-4</link><guid>https://ethomasii.github.io/dagster-changelog/index.html#1-13-4</guid><pubDate>Thu, 14 May 2026 00:00:00 +0000</pubDate><description>other: **What&#x27;s new:** This release introduces support for `typing.Mapping` and `typing.Sequence` annotations on op and asset inputs. A new `path_prefix` parameter has been added to `DagsterGraphQLClient` for webserver deployments behind a non-root path. Additionally, a `storage_kind` field has been added to `TableMetadataSet` to specify the storage system backing a table. A new `dagster-soda` library is also included, featuring the `SodaScanComponent` for data quality checks.
-
-**Breaking changes:** None noted.
-
-**Who should upgrade:** Users looking to leverage new features and improvements in asset management and data quality checks should upgrade.
-
-[Full release notes](https://github.com/dagster-io/dagster/releases/tag/1.13.4)</description></item><item><title>1.13.3 - 1.13.3 (core) / 0.29.3 (libraries)</title><link>https://ethomasii.github.io/dagster-changelog/index.html#1-13-3</link><guid>https://ethomasii.github.io/dagster-changelog/index.html#1-13-3</guid><pubDate>Thu, 30 Apr 2026 00:00:00 +0000</pubDate><description>other: **What&#x27;s new:** The release introduces an `owners` parameter for `define_asset_job` and enhances error messages for missing configurations in Dagster jobs. New libraries for ClickHouse have been added, along with improved UI features such as client-side validation for YAML editors and redesigned sensor dry run dialogs. PostgreSQL now supports workload identity federation authentication.
+[Full release notes](https://github.com/dagster-io/dagster/releases/tag/1.13.4)</description></item><item><title>1.13.3 - 1.13.3 (core) / 0.29.3 (libraries)</title><link>https://ethomasii.github.io/dagster-changelog/index.html#1-13-3</link><guid>https://ethomasii.github.io/dagster-changelog/index.html#1-13-3</guid><pubDate>Thu, 30 Apr 2026 00:00:00 +0000</pubDate><description>other: **What&#x27;s new:** The release introduces an `owners` parameter for `define_asset_job` and improves error messages for missing configurations in Dagster jobs. New libraries for ClickHouse have been added, along with enhanced UI features such as client-side validation for YAML editors and redesigned sensor dry run dialogs. PostgreSQL now supports workload identity federation authentication.
 
 **Breaking changes:** None noted.
 
@@ -192,19 +192,19 @@ Users looking to orchestrate dbt projects on Snowflake should consider upgrading
 
 **Breaking changes:** The `dg utils integrations` sub-command has been removed.
 
-**Who should upgrade:** All users are encouraged to upgrade to benefit from the latest features and bug fixes.
+**Who should upgrade:** Users looking to take advantage of the new UI features and bug fixes should upgrade.
 
-[Full release notes](https://github.com/dagster-io/dagster/releases/tag/1.13.2)</description></item><item><title>1.13.1 - 1.13.1 (core) / 0.29.1 (libraries)</title><link>https://ethomasii.github.io/dagster-changelog/index.html#1-13-1</link><guid>https://ethomasii.github.io/dagster-changelog/index.html#1-13-1</guid><pubDate>Fri, 17 Apr 2026 00:00:00 +0000</pubDate><description>other: **What&#x27;s new:** The release introduces `PipesCompositeMessageReader` for handling multiple message streams and enhances asset selection syntax with new attributes like `sensor:` and `job:`. State-backed integration components now default to `LOCAL_FILESYSTEM` for state storage. Additionally, the `DagsterDbtTranslatorSettings.enable_source_metadata` is now `True` by default.
+[Full release notes](https://github.com/dagster-io/dagster/releases/tag/1.13.2)</description></item><item><title>1.13.1 - 1.13.1 (core) / 0.29.1 (libraries)</title><link>https://ethomasii.github.io/dagster-changelog/index.html#1-13-1</link><guid>https://ethomasii.github.io/dagster-changelog/index.html#1-13-1</guid><pubDate>Fri, 17 Apr 2026 00:00:00 +0000</pubDate><description>other: **What&#x27;s new:** The release introduces `PipesCompositeMessageReader` for handling multiple concurrent message streams and enhances asset selection syntax with new attributes like `sensor:` and `job:`. State-backed integration components now default to `LOCAL_FILESYSTEM` for state storage. Additionally, the `DagsterDbtTranslatorSettings.enable_source_metadata` now defaults to `True`.
 
 **Breaking changes:** None noted.
 
 **Who should upgrade:** All users are encouraged to upgrade due to a fixed SQL injection vulnerability.
 
-[Full release notes](https://github.com/dagster-io/dagster/releases/tag/1.13.1)</description></item><item><title>1.13.0 - 1.13.0 (core) / 0.29.0 (libraries)</title><link>https://ethomasii.github.io/dagster-changelog/index.html#1-13-0</link><guid>https://ethomasii.github.io/dagster-changelog/index.html#1-13-0</guid><pubDate>Thu, 09 Apr 2026 00:00:00 +0000</pubDate><description>other: **What&#x27;s new:** This release introduces AI-assisted development tools and support for virtual assets, allowing for more dynamic asset modeling. It also enhances integrations with various data tools and improves observability and operational support. Additionally, job-level config defaults are now applied when partial config is provided.
+[Full release notes](https://github.com/dagster-io/dagster/releases/tag/1.13.1)</description></item><item><title>1.13.0 - 1.13.0 (core) / 0.29.0 (libraries)</title><link>https://ethomasii.github.io/dagster-changelog/index.html#1-13-0</link><guid>https://ethomasii.github.io/dagster-changelog/index.html#1-13-0</guid><pubDate>Thu, 09 Apr 2026 00:00:00 +0000</pubDate><description>other: **What&#x27;s new:** This release introduces AI-assisted development tools, including a collection of Dagster-focused AI skills. It also adds support for virtual assets, allowing for the modeling of database views that reflect upstream changes without materialization. Additionally, over 20 new components have been added or expanded for various integrations.
 
-**Breaking changes:** Removed deprecated `external_asset_from_spec`, `external_assets_from_specs`, and several other deprecated parameters and methods across various integrations. 
+**Breaking changes:** Removed deprecated `external_asset_from_spec`, `external_assets_from_specs`, and several other deprecated parameters and methods across various integrations.
 
-**Who should upgrade:** Users looking to leverage new AI features and improved integration capabilities should consider upgrading.
+**Who should upgrade:** Users looking to leverage new AI capabilities and virtual asset support should consider upgrading.
 
 [Full release notes](https://github.com/dagster-io/dagster/releases/tag/1.13.0)</description></item><item><title>1.12.22 - 1.12.22 (core) / 0.28.22 (libraries)</title><link>https://ethomasii.github.io/dagster-changelog/index.html#1-12-22</link><guid>https://ethomasii.github.io/dagster-changelog/index.html#1-12-22</guid><pubDate>Thu, 02 Apr 2026 00:00:00 +0000</pubDate><description>other: **What&#x27;s new:** Users can now configure `agent_queue` and `image` in `pyproject.toml` for `dg` projects, which will be included in the generated `dagster_cloud.yaml`. New commands for querying job metadata and asset checks have been added. The asset overview page now features a loading spinner, and the legacy asset catalog component has been removed. 
 
@@ -212,55 +212,55 @@ Users looking to orchestrate dbt projects on Snowflake should consider upgrading
 
 **Who should upgrade:** All users are encouraged to upgrade to take advantage of the new features and bug fixes.
 
-[Full release notes](https://github.com/dagster-io/dagster/releases/tag/1.12.22)</description></item><item><title>1.12.21 - 1.12.21 (core) / 0.28.21 (libraries)</title><link>https://ethomasii.github.io/dagster-changelog/index.html#1-12-21</link><guid>https://ethomasii.github.io/dagster-changelog/index.html#1-12-21</guid><pubDate>Thu, 26 Mar 2026 00:00:00 +0000</pubDate><description>other: **What&#x27;s new:** The `setuptools&lt;82` pin has been removed from the `dagster` package. Support for the `partitions` attribute in asset selection syntax has been added, and a date range picker is now available in the backfill modal for date-formatted partitions. Additionally, Spark Declarative Pipeline support is in feature preview.
+[Full release notes](https://github.com/dagster-io/dagster/releases/tag/1.12.22)</description></item><item><title>1.12.21 - 1.12.21 (core) / 0.28.21 (libraries)</title><link>https://ethomasii.github.io/dagster-changelog/index.html#1-12-21</link><guid>https://ethomasii.github.io/dagster-changelog/index.html#1-12-21</guid><pubDate>Thu, 26 Mar 2026 00:00:00 +0000</pubDate><description>other: **What&#x27;s new:** The `setuptools&lt;82` pin has been removed from the `dagster` package. New support for the `partitions` attribute in asset selection syntax allows filtering by partition definition type. A date range picker has been added to the backfill modal for date-formatted partitions, and Spark Declarative Pipeline support is now in feature preview.
 
 **Breaking changes:** None noted.
 
 **Who should upgrade:** Users looking to leverage the new asset selection features and UI improvements should upgrade.
 
-[Full release notes](https://github.com/dagster-io/dagster/releases/tag/1.12.21)</description></item><item><title>1.12.20 - 1.12.20 (core) / 0.28.20 (libraries)</title><link>https://ethomasii.github.io/dagster-changelog/index.html#1-12-20</link><guid>https://ethomasii.github.io/dagster-changelog/index.html#1-12-20</guid><pubDate>Thu, 19 Mar 2026 00:00:00 +0000</pubDate><description>other: **What&#x27;s new:** New execution context classes now include a `multi_partition_key` property for multi-partition runs. The Databricks job run URL is clickable in the Dagster UI, and the `dbt_cloud_assets` decorator supports partitioned assets. Additionally, Fivetran observability now includes a polling sensor and enhanced metadata for connector assets.
+[Full release notes](https://github.com/dagster-io/dagster/releases/tag/1.12.21)</description></item><item><title>1.12.20 - 1.12.20 (core) / 0.28.20 (libraries)</title><link>https://ethomasii.github.io/dagster-changelog/index.html#1-12-20</link><guid>https://ethomasii.github.io/dagster-changelog/index.html#1-12-20</guid><pubDate>Thu, 19 Mar 2026 00:00:00 +0000</pubDate><description>other: **What&#x27;s new:** New execution context classes now include a `multi_partition_key` property for multi-partition runs. The Databricks job run URL is clickable in the Dagster UI, and the `dbt_cloud_assets` decorator supports partitioned assets. Additionally, a polling sensor for Fivetran observability has been added, along with enhancements to the Fivetran workspace and Kubernetes support.
 
 **Breaking changes:** None noted.
 
-**Who should upgrade:** All users are encouraged to upgrade to benefit from the latest features and bug fixes.
+**Who should upgrade:** Users looking to leverage the new features and bug fixes should consider upgrading.
 
-[Full release notes](https://github.com/dagster-io/dagster/releases/tag/1.12.20)</description></item><item><title>1.12.19 - 1.12.19 (core) / 0.28.19 (libraries)</title><link>https://ethomasii.github.io/dagster-changelog/index.html#1-12-19</link><guid>https://ethomasii.github.io/dagster-changelog/index.html#1-12-19</guid><pubDate>Thu, 12 Mar 2026 00:00:00 +0000</pubDate><description>other: **What&#x27;s new:** A &quot;Report Execution&quot; dialog has been added for manual check evaluations. New database pool configuration options are available for `dg dev` and `dagster dev`. The `dagster-databricks` and `dagster-gcp` libraries now support additional resource components for declarative YAML configuration.
+[Full release notes](https://github.com/dagster-io/dagster/releases/tag/1.12.20)</description></item><item><title>1.12.19 - 1.12.19 (core) / 0.28.19 (libraries)</title><link>https://ethomasii.github.io/dagster-changelog/index.html#1-12-19</link><guid>https://ethomasii.github.io/dagster-changelog/index.html#1-12-19</guid><pubDate>Thu, 12 Mar 2026 00:00:00 +0000</pubDate><description>other: **What&#x27;s new:** A &quot;Report Execution&quot; dialog has been added for manually recording check evaluation results. New database pool configuration options are available for `dg dev` and `dagster dev`. The `dagster-azure` and `dagster-gcp` libraries now support new resource components for declarative YAML configuration. Additionally, `DatabricksAssetBundleComponent` enhancements allow for selective execution of tasks and improved variable resolution.
 
 **Breaking changes:** None noted.
 
-**Who should upgrade:** All users are encouraged to upgrade to benefit from the latest features and bug fixes.
+**Who should upgrade:** Users looking to leverage the new features and improvements in asset checks and resource configurations should upgrade.
 
-[Full release notes](https://github.com/dagster-io/dagster/releases/tag/1.12.19)</description></item><item><title>1.12.18 - 1.12.18 (core) / 0.28.18 (libraries)</title><link>https://ethomasii.github.io/dagster-changelog/index.html#1-12-18</link><guid>https://ethomasii.github.io/dagster-changelog/index.html#1-12-18</guid><pubDate>Thu, 05 Mar 2026 00:00:00 +0000</pubDate><description>other: **What&#x27;s new:** Event type filtering has been added to the asset Recent Updates timeline, allowing users to toggle between Materializations and Observations. The `psycopg2-binary` dependency has been removed from `dagster-postgres`, and users may need to add it explicitly. The launchpad UI has improvements, including better handling of optional resource defaults and asset health status indicators.
+[Full release notes](https://github.com/dagster-io/dagster/releases/tag/1.12.19)</description></item><item><title>1.12.18 - 1.12.18 (core) / 0.28.18 (libraries)</title><link>https://ethomasii.github.io/dagster-changelog/index.html#1-12-18</link><guid>https://ethomasii.github.io/dagster-changelog/index.html#1-12-18</guid><pubDate>Thu, 05 Mar 2026 00:00:00 +0000</pubDate><description>other: **What&#x27;s new:** Event type filtering has been added to the asset Recent Updates timeline, allowing toggling between Materializations and Observations. The `psycopg2-binary` dependency has been removed from `dagster-postgres`, and users may need to add it explicitly. The launchpad UI has improvements, including better asset health status indicators and a message for stale config in reloaded code locations.
 
 **Breaking changes:** `psycopg2-binary` has been removed as a dependency from `dagster-postgres`.
 
-**Who should upgrade:** Users relying on the `psycopg2-binary` dependency should upgrade to ensure compatibility.
+**Who should upgrade:** Users who rely on the `psycopg2-binary` dependency should upgrade to ensure compatibility.
 
 [Full release notes](https://github.com/dagster-io/dagster/releases/tag/1.12.18)</description></item><item><title>1.12.17 - 1.12.17 (core) / 0.28.17 (libraries)</title><link>https://ethomasii.github.io/dagster-changelog/index.html#1-12-17</link><guid>https://ethomasii.github.io/dagster-changelog/index.html#1-12-17</guid><pubDate>Fri, 27 Feb 2026 00:00:00 +0000</pubDate><description>other: **What&#x27;s new:** This release fixes a bug related to the inclusion of the built webapp in `dagster-webserver`, which previously caused the Dagster UI to fail to load. Users should experience improved stability when accessing the UI.
 
 **Breaking changes:** None noted.
 
-**Who should upgrade:** All users experiencing issues with the Dagster UI are encouraged to upgrade.
+**Who should upgrade:** All users experiencing issues with the Dagster UI are encouraged to upgrade. 
 
 [Full release notes](https://github.com/dagster-io/dagster/releases/tag/1.12.17)</description></item><item><title>1.12.15 - 1.12.15 (core) / 0.28.15 (libraries)</title><link>https://ethomasii.github.io/dagster-changelog/index.html#1-12-15</link><guid>https://ethomasii.github.io/dagster-changelog/index.html#1-12-15</guid><pubDate>Fri, 20 Feb 2026 00:00:00 +0000</pubDate><description>other: **What&#x27;s new:** Pool names can now include any non-whitespace character. The `EcsRunLauncher` will retry task launches if a RunTask API call fails due to throttling errors. Additionally, Tableau workbooks and projects can now be filtered using `workbook_selector` and `project_selector`.
 
 **Breaking changes:** None noted.
 
-**Who should upgrade:** All users should consider upgrading to take advantage of the new features and bug fixes.
+**Who should upgrade:** Users looking to utilize the new pool naming feature and improved integrations with AWS and Tableau should upgrade.
 
 [Full release notes](https://github.com/dagster-io/dagster/releases/tag/1.12.15)</description></item><item><title>1.12.14 - 1.12.14 (core) / 0.28.14 (libraries)</title><link>https://ethomasii.github.io/dagster-changelog/index.html#1-12-14</link><guid>https://ethomasii.github.io/dagster-changelog/index.html#1-12-14</guid><pubDate>Thu, 05 Feb 2026 00:00:00 +0000</pubDate><description>other: **What&#x27;s new:** The `@asset_check` and `AssetCheckSpec` now support a `partitions_def` parameter for targeted checks on specific partitions. Additionally, the &quot;Select all&quot; checkbox has been restored in the Automations list.
 
 **Breaking changes:** None noted.
 
-**Who should upgrade:** All users are encouraged to upgrade to benefit from performance improvements and bug fixes.
+**Who should upgrade:** Users looking to enhance partition checks and improve UI functionality should consider upgrading.
 
 [Full release notes](https://github.com/dagster-io/dagster/releases/tag/1.12.14)</description></item><item><title>1.12.13 - 1.12.13 (core) / 0.28.13 (libraries)</title><link>https://ethomasii.github.io/dagster-changelog/index.html#1-12-13</link><guid>https://ethomasii.github.io/dagster-changelog/index.html#1-12-13</guid><pubDate>Fri, 30 Jan 2026 00:00:00 +0000</pubDate><description>other: **What&#x27;s new:** The `PolytomicComponent` has been introduced to represent Polytomic bulk sync schemas as external assets in Dagster. Additionally, a warning log has been added in `dagster-fivetran` to assist users in troubleshooting permission issues when no Fivetran groups are found.
 
 **Breaking changes:** None noted.
 
-**Who should upgrade:** Users looking to utilize the new Polytomic features and improve troubleshooting for Fivetran integrations should upgrade.
+**Who should upgrade:** Users looking to utilize the new Polytomic features or improve their Fivetran integration should upgrade.
 
-[Full release notes](https://github.com/dagster-io/dagster/releases/tag/1.12.13)</description></item><item><title>1.12.12 - 1.12.12 (core) / 0.28.12 (libraries)</title><link>https://ethomasii.github.io/dagster-changelog/index.html#1-12-12</link><guid>https://ethomasii.github.io/dagster-changelog/index.html#1-12-12</guid><pubDate>Thu, 22 Jan 2026 00:00:00 +0000</pubDate><description>other: **What&#x27;s new:** The `dg plus deploy start` command now includes deployment validation similar to `dagster-cloud ci check`. New components have been added to the `dagster-aws` library, and the maximum Kubernetes version has been increased to 35.x.x. Users can now unpin asset groups that no longer contain any assets in the UI.
+[Full release notes](https://github.com/dagster-io/dagster/releases/tag/1.12.13)</description></item><item><title>1.12.12 - 1.12.12 (core) / 0.28.12 (libraries)</title><link>https://ethomasii.github.io/dagster-changelog/index.html#1-12-12</link><guid>https://ethomasii.github.io/dagster-changelog/index.html#1-12-12</guid><pubDate>Thu, 22 Jan 2026 00:00:00 +0000</pubDate><description>other: **What&#x27;s new:** The `dg plus deploy start` command now includes deployment validation similar to `dagster-cloud ci check`. New components have been added to the `dagster-aws` library, and the maximum Kubernetes version has been increased to 35.x.x. Users can now unpin asset groups that no longer contain assets.
 
 **Breaking changes:** None noted.
 
@@ -276,15 +276,15 @@ Users looking to orchestrate dbt projects on Snowflake should consider upgrading
 
 **Breaking changes:** None noted.
 
-**Who should upgrade:** Users experiencing issues with the &quot;Catalog&quot; tab should upgrade to this version.
+**Who should upgrade:** Users experiencing issues with the &quot;Catalog&quot; tab in the Dagster UI should upgrade to this version.
 
-[Full release notes](https://github.com/dagster-io/dagster/releases/tag/1.12.10)</description></item><item><title>1.12.9 - 1.12.9 (core) / 0.28.9 (libraries)</title><link>https://ethomasii.github.io/dagster-changelog/index.html#1-12-9</link><guid>https://ethomasii.github.io/dagster-changelog/index.html#1-12-9</guid><pubDate>Thu, 08 Jan 2026 00:00:00 +0000</pubDate><description>other: **What&#x27;s new:** The core `dagster` package and most libraries are now compatible with Python 3.14, with added support for Python 3.13 during deployment. New features include a `region` flag for EU users in `dg plus login`, automatic tagging of runs with `dagster/code_location`, and updates to the `bulk_actions` and `asset_keys` tables for MySQL storage. Additionally, `dagster-dbt` now supports dbt-core 1.11.
+[Full release notes](https://github.com/dagster-io/dagster/releases/tag/1.12.10)</description></item><item><title>1.12.9 - 1.12.9 (core) / 0.28.9 (libraries)</title><link>https://ethomasii.github.io/dagster-changelog/index.html#1-12-9</link><guid>https://ethomasii.github.io/dagster-changelog/index.html#1-12-9</guid><pubDate>Thu, 08 Jan 2026 00:00:00 +0000</pubDate><description>other: **What&#x27;s new:** The core `dagster` package and most libraries are now compatible with Python 3.14, with added support for Python 3.13 during deployment. New features include a `region` flag for `dg plus login`, automatic tagging of runs with `dagster/code_location`, and updates to the `bulk_actions` and `asset_keys` tables for MySQL storage. Additionally, `dagster-dbt` now supports dbt-core 1.11.
 
 **Breaking changes:** None noted.
 
 **Who should upgrade:** Users looking to leverage the latest Python compatibility and new features should upgrade.
 
-[Full release notes](https://github.com/dagster-io/dagster/releases/tag/1.12.9)</description></item><item><title>1.12.8 - 1.12.8 (core) / 0.28.8 (libraries)</title><link>https://ethomasii.github.io/dagster-changelog/index.html#1-12-8</link><guid>https://ethomasii.github.io/dagster-changelog/index.html#1-12-8</guid><pubDate>Mon, 29 Dec 2025 00:00:00 +0000</pubDate><description>other: **What&#x27;s new:** The `dg plus deploy` commands now support Python versions 3.13 and 3.14. This enhances compatibility for users working with these Python versions.
+[Full release notes](https://github.com/dagster-io/dagster/releases/tag/1.12.9)</description></item><item><title>1.12.8 - 1.12.8 (core) / 0.28.8 (libraries)</title><link>https://ethomasii.github.io/dagster-changelog/index.html#1-12-8</link><guid>https://ethomasii.github.io/dagster-changelog/index.html#1-12-8</guid><pubDate>Mon, 29 Dec 2025 00:00:00 +0000</pubDate><description>other: **What&#x27;s new:** The `dg plus deploy` commands now support Python versions 3.13 and 3.14. This enhances compatibility for users upgrading their Python environments.
 
 **Breaking changes:** None noted.
 
@@ -292,7 +292,7 @@ Users looking to orchestrate dbt projects on Snowflake should consider upgrading
 
 [Full release notes](https://github.com/dagster-io/dagster/releases/tag/1.12.8)</description></item><item><title>1.12.7 - 1.12.7 (core) / 0.28.7 (libraries)</title><link>https://ethomasii.github.io/dagster-changelog/index.html#1-12-7</link><guid>https://ethomasii.github.io/dagster-changelog/index.html#1-12-7</guid><pubDate>Fri, 19 Dec 2025 00:00:00 +0000</pubDate><description>other: **What&#x27;s new:** Performance for calculating partition keys for time window partitions with exclusions has been optimized. The `timedelta` and `datetime` are now accessible in the `datetime` context, and `FreshnessPolicy` is available in the `dg` context. Assets can now be annotated with up to 10 kinds, and arbitrary resource parameters can be hidden in the UI. 
 
-**Breaking changes:** The `dg docs` cli group has been removed, and the `integrations` subcommand has been moved to `dg utils integrations`.
+**Breaking changes:** The `dg docs` CLI group has been removed, and the `integrations` subcommand has been moved to `dg utils integrations`.
 
 **Who should upgrade:** Users looking for improved performance and new features should consider upgrading.
 
@@ -300,6 +300,6 @@ Users looking to orchestrate dbt projects on Snowflake should consider upgrading
 
 **Breaking changes:** None noted.
 
-**Who should upgrade:** Users of the CLI and integrations with dbt and Tableau should consider upgrading.
+**Who should upgrade:** Users of the CLI and integrations with dbt and Tableau should consider upgrading for improved functionality and bug fixes.
 
 [Full release notes](https://github.com/dagster-io/dagster/releases/tag/1.12.6)</description></item></channel></rss>
